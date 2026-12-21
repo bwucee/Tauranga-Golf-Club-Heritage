@@ -22,7 +22,7 @@ for p,s in scans.items():
   t=p.parent/unquote(u.path) if u.path else p
   assert t.exists(),f'{p.name}: missing {link}'
   if u.fragment and t in scans:assert u.fragment in scans[t].ids,f'{p.name}: missing fragment {link}'
-# Only the two explicitly approved complete source documents are published.
+# Only the explicitly approved complete source documents in the manifest are published.
 import json,hashlib,re
 source_documents=json.loads((R/'content/documents.json').read_text())
 allowed={R/doc['path'] for doc in source_documents}
