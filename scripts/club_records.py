@@ -53,7 +53,8 @@ def build_club_records(records, page, heading):
     body += '<ul>' + ''.join(f'<li><a href="#{key}">{title}</a></li>'
                             for key, (title, _, _) in RECORD_AREAS.items())
     body += ('<li><a href="life-members.html">Life Members</a></li>'
-             '<li><a href="trophies.html">Trophy register</a></li></ul>')
+             '<li><a href="trophies.html">Trophy register</a></li>'
+             '<li><a href="veteran-records.html">Veterans’ historical office-holder records</a></li></ul>')
     for key, (title, link, label) in RECORD_AREAS.items():
         body += f'<section id="{key}"><h2>{title}</h2>'
         appointments = sorted(
