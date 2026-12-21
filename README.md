@@ -35,7 +35,7 @@ Chapter IDs: `beginnings` (1903–1923), `interwar` (1924–1945), `postwar` (19
 
 ## Historical sources and permissions
 
-Book: *Pars from the Past*, edited by David G. S. Mowat, 2014. Printed page numbers match PDF page numbers. On 10 November 2026 the project owner explicitly requested complete source documents in the public archive. The original book and searchable 1968 programme are now retained unchanged in `documents/`; other source PDFs remain excluded. `content/documents.json` records their page counts, byte sizes and hashes.
+Book: *Pars from the Past*, edited by David G. S. Mowat, 2014. Printed page numbers match PDF page numbers. On 10 November 2026 the project owner explicitly requested complete source documents in the public archive. The original book and searchable 1968 programme are retained in `documents/`. On 21 December 2026 the project owner additionally authorised Deidre Hartley’s *The Tauranga Golf Course 1904–2001*, retained there as the complete supplied compressed scan; other source PDFs remain excluded. `content/documents.json` records their page counts, byte sizes and hashes.
 
 Supporting sources:
 - https://www.taurangagolf.co.nz/history?ComeFromCat=1338
@@ -83,7 +83,7 @@ The home page now leads to `subjects.html`: greenkeeping, resident professionals
 
 `content/catalogue.json` contains subject definitions, people and 12 cross-indexed descriptions of the 1968 programme. People can link to book pages and separately contributed stories. A person’s event year and the date their information was contributed are distinct. More people and earlier/later source records can be added without inventing a book chapter or changing original book pages.
 
-`content/heritage-additions.json` retains the previously assembled life-member profiles, supplied photographs and Jack Carter’s recollection. `scripts/catalogue_views.py` renders subject and person routes and extends search to these sources and later contributions. The complete searchable programme and original book are served from `documents/` following the owner’s 10 November 2026 request. Original DOCX files remain outside the public website. Original book readers remain unchanged; corrections to contributed transcriptions are noted with contributor and date.
+`content/heritage-additions.json` retains the previously assembled life-member profiles, supplied photographs and Jack Carter’s recollection. `scripts/catalogue_views.py` renders subject and person routes and extends search to these sources and later contributions. The complete searchable programme and original book are served from `documents/` following the owner’s 10 November 2026 request, as is the Hartley historical compilation authorised on 21 December 2026. Original DOCX files remain outside the public website. Original book readers remain unchanged; corrections to contributed transcriptions are noted with contributor and date.
 
 The project owner authorised publication of the 10 November 2026 additions, including the extracted programme photographs, on that date.
 
@@ -107,7 +107,7 @@ The cross-subject catalogue includes eight volunteer/benefactor themes and 37 so
 
 ## Direct source navigation
 
-Complete original PDFs are available from the Archive. Book references open `documents/pars-from-the-past.pdf#page=N`; programme references open `documents/spalding-masters-1968-searchable.pdf#page=N`, where the PDF page is the printed programme page plus two. Covers are PDF pages 1–2 and 51–52. Subject references open the PDF directly, with web text views retained beside book links. A bundled Mozilla PDF.js 5.4.624 legacy reader provides page browsing, zoom and search, including in browsers without native PDF display. Page links now use `pdf-viewer/web/viewer.html?file=../../documents/FILE.pdf#page=N`; raw PDFs remain available to download. Programme source records and photograph captions also link directly to the relevant PDF page.
+Complete original PDFs are available from the Archive. Book references open `documents/pars-from-the-past.pdf#page=N`; programme references open `documents/spalding-masters-1968-searchable.pdf#page=N`, where the PDF page is the printed programme page plus two. Covers are PDF pages 1–2 and 51–52. Hartley references open `documents/deidre-hartley-tauranga-golf-course-1904-2001.pdf#page=N`; cite the actual PDF page when extracting from the scan. Subject references open the PDF directly, with web text views retained beside book links. A bundled Mozilla PDF.js 5.4.624 legacy reader provides page browsing, zoom and search, including in browsers without native PDF display. Page links now use `pdf-viewer/web/viewer.html?file=../../documents/FILE.pdf#page=N`; raw PDFs remain available to download. Programme source records and photograph captions also link directly to the relevant PDF page.
 
 The Mozilla PDF.js distribution is vendored in `pdf-viewer/`, with its Apache 2.0 licence retained. It comes from the official v5.4.624 release; source maps and the sample PDF were omitted, the default document and title were changed, and an archive navigation bar was added. No remote viewer service receives the documents.
 
