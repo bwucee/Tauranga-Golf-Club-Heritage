@@ -47,3 +47,6 @@ header{max-width:none;background:#fff;padding:25px max(24px,calc((100vw - 1224px
     gap: 16px;
   }
 }
+
+/* Hartley’s annual veteran registers: full-width, scrollable on small screens. */
+.veteran-table-wide{min-width:1100px;max-width:none}.veteran-table th,.veteran-table td{padding:10px 12px;vertical-align:top}.veteran-table th[scope=row]{white-space:nowrap}.veteran-table tbody tr:target{background:#fff4d9;outline:2px solid var(--gold);scroll-margin-top:20px}.veteran-table small{font-weight:normal;display:inline-block;margin-top:4px;font-size:12px}
