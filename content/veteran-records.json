@@ -1,0 +1,822 @@
+{
+  "source": "Deidre Hartley, The Tauranga Golf Course 1904–2001",
+  "pdf": "documents/deidre-hartley-tauranga-golf-course-1904-2001.pdf",
+  "recorded_on": "2026-12-21",
+  "men_early": [
+    {
+      "year": 1953,
+      "president": "J. MacKenzie",
+      "secretary": "R. H. Phelan",
+      "pdf_page": 103
+    },
+    {
+      "year": 1954,
+      "president": "J. MacKenzie",
+      "secretary": "R. H. Phelan",
+      "pdf_page": 103
+    },
+    {
+      "year": 1955,
+      "president": "J. MacKenzie",
+      "secretary": "R. H. Phelan",
+      "pdf_page": 103
+    },
+    {
+      "year": 1956,
+      "president": "J. Mackenzie",
+      "secretary": "R. H. Phelan",
+      "pdf_page": 103
+    },
+    {
+      "year": 1957,
+      "president": "G. Wallace",
+      "secretary": "D. C. Collins",
+      "pdf_page": 103
+    },
+    {
+      "year": 1958,
+      "president": "G. Wallace",
+      "secretary": "D. C. Collins",
+      "pdf_page": 103
+    },
+    {
+      "year": 1959,
+      "president": "D. C. Collins",
+      "secretary": "G. Wallace",
+      "pdf_page": 103
+    },
+    {
+      "year": 1960,
+      "president": "J. MacKenzie",
+      "secretary": "M. Clareke",
+      "pdf_page": 103
+    },
+    {
+      "year": 1961,
+      "president": "J. MacKenzie",
+      "secretary": "E. C. Babington",
+      "pdf_page": 103
+    },
+    {
+      "year": 1962,
+      "president": "J. Mark",
+      "secretary": "E. C. Babington",
+      "pdf_page": 103
+    },
+    {
+      "year": 1963,
+      "president": "J. Mark",
+      "secretary": "H. Du Faur",
+      "pdf_page": 103
+    },
+    {
+      "year": 1964,
+      "president": "J. Mark",
+      "secretary": "H. Du Faur",
+      "pdf_page": 103
+    },
+    {
+      "year": 1965,
+      "president": "J. Mark",
+      "secretary": "H. Du Faur",
+      "pdf_page": 103
+    },
+    {
+      "year": 1966,
+      "president": "J. Mark",
+      "secretary": "J. Mark",
+      "pdf_page": 103
+    },
+    {
+      "year": 1967,
+      "president": "J. MacKenzie",
+      "secretary": "K. C. McIntyre",
+      "pdf_page": 103
+    },
+    {
+      "year": 1968,
+      "president": "E. C. Babington",
+      "secretary": "K. C. McIntyre",
+      "pdf_page": 103
+    },
+    {
+      "year": 1969,
+      "president": "E. C. Babington",
+      "secretary": "K. C. McIntyre",
+      "pdf_page": 103
+    },
+    {
+      "year": 1970,
+      "president": "K. C. McIntyre",
+      "secretary": "K. Thompson",
+      "pdf_page": 103
+    },
+    {
+      "year": 1971,
+      "president": "K. Thompson",
+      "secretary": "C. Colson",
+      "pdf_page": 103
+    },
+    {
+      "year": 1972,
+      "president": "E. M. Blomfield",
+      "secretary": "C. Colson",
+      "pdf_page": 103
+    },
+    {
+      "year": 1973,
+      "president": "O. H. Simmonds",
+      "secretary": "M. F. Rhodes",
+      "pdf_page": 103
+    }
+  ],
+  "men_committees": [
+    {
+      "year": 1974,
+      "president": "C. Colson",
+      "vice_president": "",
+      "secretary": "C. Rhodes",
+      "treasurer": "P. Casey",
+      "committee": [
+        "K. Golden",
+        "B. Sanders",
+        "T. Kerr",
+        "L. Woods"
+      ],
+      "bop_delegate": "",
+      "other": "",
+      "pdf_page": 103
+    },
+    {
+      "year": 1975,
+      "president": "L. Woods",
+      "vice_president": "K. Golden",
+      "secretary": "J. Farmer",
+      "treasurer": "P. Casey",
+      "committee": [
+        "T. Kerr",
+        "C. Rhodes",
+        "B. Sanders"
+      ],
+      "bop_delegate": "",
+      "other": "",
+      "pdf_page": 103
+    },
+    {
+      "year": 1976,
+      "president": "K. G. Golden",
+      "vice_president": "T. Kerr",
+      "secretary": "J. Farmer",
+      "treasurer": "P. Casey",
+      "committee": [
+        "G. Easthorpe",
+        "S. Lang",
+        "P. Layton"
+      ],
+      "bop_delegate": "",
+      "other": "",
+      "pdf_page": 103
+    },
+    {
+      "year": 1977,
+      "president": "B. Sanders",
+      "vice_president": "P. Layton",
+      "secretary": "J. Farmer",
+      "treasurer": "P. Casey",
+      "committee": [
+        "T. Kerr",
+        "S. Lang",
+        "G. Thompson"
+      ],
+      "bop_delegate": "",
+      "other": "",
+      "pdf_page": 103
+    },
+    {
+      "year": 1978,
+      "president": "P. Layton",
+      "vice_president": "T. Kerr",
+      "secretary": "J. Farmer",
+      "treasurer": "J. Beamsley",
+      "committee": [
+        "V. Armstrong",
+        "P. Hamilton",
+        "L. Marshall",
+        "G. Thompson"
+      ],
+      "bop_delegate": "",
+      "other": "",
+      "pdf_page": 103
+    },
+    {
+      "year": 1979,
+      "president": "V. Armstrong",
+      "vice_president": "G. Thompson",
+      "secretary": "J. Farmer",
+      "treasurer": "J. Beamsley",
+      "committee": [
+        "T. Bould",
+        "J. Brennan",
+        "S. Carswell",
+        "P. Hamilton",
+        "L. Marshall"
+      ],
+      "bop_delegate": "",
+      "other": "",
+      "pdf_page": 103
+    },
+    {
+      "year": 1980,
+      "president": "G. Thompson",
+      "vice_president": "J. Beamsley",
+      "secretary": "J. Farmer",
+      "treasurer": "C. Sheerin",
+      "committee": [
+        "T. Bould",
+        "J. Brennan",
+        "S. Carswell",
+        "P. Hamilton",
+        "A. Kidd"
+      ],
+      "bop_delegate": "",
+      "other": "",
+      "pdf_page": 103
+    },
+    {
+      "year": 1981,
+      "president": "J. Beamsley",
+      "vice_president": "J. Farmer",
+      "secretary": "S. Carswel",
+      "treasurer": "C. Sheerin",
+      "committee": [
+        "J. Brennan",
+        "W. Fauls",
+        "P. Johnston",
+        "A. Kidd",
+        "F. Wiggins"
+      ],
+      "bop_delegate": "",
+      "other": "",
+      "pdf_page": 103
+    },
+    {
+      "year": 1982,
+      "president": "J. Beamsley",
+      "vice_president": "",
+      "secretary": "S. Carswll",
+      "treasurer": "F. Wiggons",
+      "committee": [
+        "J. Brennan",
+        "F. Burke",
+        "W. Faulds",
+        "P. Johnston",
+        "A. Kidd"
+      ],
+      "bop_delegate": "",
+      "other": "",
+      "pdf_page": 103
+    },
+    {
+      "year": 1983,
+      "president": "J. Farmer",
+      "vice_president": "S. Caswell",
+      "secretary": "P. Johnston",
+      "treasurer": "F. Wiggens",
+      "committee": [
+        "F. Byrke",
+        "R. Cooney",
+        "W. Faulds",
+        "A. Kidd",
+        "F. Mackie"
+      ],
+      "bop_delegate": "A. Kidd",
+      "other": "BOP Vets president: H. Glazebrook",
+      "pdf_page": 103
+    },
+    {
+      "year": 1984,
+      "president": "S. Carswell",
+      "vice_president": "P. Johnston",
+      "secretary": "J. Simmons",
+      "treasurer": "F. Wiggins",
+      "committee": [
+        "F. Burke",
+        "W. Calver",
+        "R. Cooney",
+        "F. Mackie",
+        "J. Simmons",
+        "J. Webber"
+      ],
+      "bop_delegate": "A. Kidd",
+      "other": "Assistant treasurer: A. Kidd",
+      "pdf_page": 103
+    },
+    {
+      "year": 1985,
+      "president": "P. Johnston",
+      "vice_president": "W. Calver",
+      "secretary": "A. Trustrum",
+      "treasurer": "J. Webber",
+      "committee": [
+        "D. Barnes",
+        "K. Bowden",
+        "L. Hutcheson",
+        "N. Payne",
+        "S. Shearman",
+        "T. Upton"
+      ],
+      "bop_delegate": "A. Kidd",
+      "other": "",
+      "pdf_page": 104
+    },
+    {
+      "year": 1986,
+      "president": "W. Calver",
+      "vice_president": "N. Payne",
+      "secretary": "A. Trustrum",
+      "treasurer": "D. Barnes",
+      "committee": [
+        "K. Bowden",
+        "L. Hutcheson",
+        "B. Krause",
+        "F. Lauder",
+        "S. Shearman",
+        "P. Steward"
+      ],
+      "bop_delegate": "A. Kidd",
+      "other": "",
+      "pdf_page": 104
+    },
+    {
+      "year": 1987,
+      "president": "N. Payne",
+      "vice_president": "D. Barnes",
+      "secretary": "A. Trustrum",
+      "treasurer": "F. Shearman",
+      "committee": [
+        "P. Harford",
+        "B. Krause",
+        "F. Lauder",
+        "P. Stewart",
+        "B. Vinnicombe",
+        "P. Wilson"
+      ],
+      "bop_delegate": "A. Kidd",
+      "other": "",
+      "pdf_page": 104
+    },
+    {
+      "year": 1988,
+      "president": "B. Krause",
+      "vice_president": "B. Allen / G. Mason",
+      "secretary": "B. Vinnicombe",
+      "treasurer": "F. Shearman",
+      "committee": [
+        "R. Christie",
+        "P. Harford",
+        "C. Marchant",
+        "G. Mason",
+        "P. Steward",
+        "P. Wilson"
+      ],
+      "bop_delegate": "P. Wilson",
+      "other": "",
+      "pdf_page": 104
+    },
+    {
+      "year": 1989,
+      "president": "G. Mason",
+      "vice_president": "B. Vinnicombe",
+      "secretary": "F. Shearman",
+      "treasurer": "C. Marchant",
+      "committee": [
+        "R. Christie",
+        "P. Harford",
+        "F. Wiggins",
+        "A. Stewart",
+        "M. Kelly",
+        "J. Tutbury"
+      ],
+      "bop_delegate": "P. Steward",
+      "other": "BOP Vets president: P. Wilson",
+      "pdf_page": 104
+    },
+    {
+      "year": 1990,
+      "president": "B. Vinnicombe",
+      "vice_president": "M. Kelly",
+      "secretary": "F. Higgins",
+      "treasurer": "C. Marchant",
+      "committee": [
+        "B. Baker",
+        "S. Davies",
+        "J. Hill",
+        "B. Huffadine",
+        "A. Srewart",
+        "F. Whelan"
+      ],
+      "bop_delegate": "M. Kelly",
+      "other": "",
+      "pdf_page": 104
+    },
+    {
+      "year": 1991,
+      "president": "M. Kelly",
+      "vice_president": "B. Baker / J. Newman",
+      "secretary": "B. Baker / P. Cederman",
+      "treasurer": "R. Wilberfoss",
+      "committee": [
+        "P. Cederman",
+        "B. Child",
+        "J. Hill",
+        "T. Mills",
+        "J. Newman",
+        "A. Stewart",
+        "F. Whelan"
+      ],
+      "bop_delegate": "R. Holden",
+      "other": "",
+      "pdf_page": 104
+    },
+    {
+      "year": 1992,
+      "president": "J. Newman",
+      "vice_president": "B. Baker",
+      "secretary": "P. Cederman",
+      "treasurer": "P. Munn",
+      "committee": [
+        "P. Brown",
+        "B. Childs",
+        "R. Holden",
+        "T. Mills",
+        "F. Whelan",
+        "H. Wills"
+      ],
+      "bop_delegate": "R. Holden",
+      "other": "",
+      "pdf_page": 104
+    },
+    {
+      "year": 1993,
+      "president": "B. Baker",
+      "vice_president": "P. Munn",
+      "secretary": "P. Cederman",
+      "treasurer": "P. Munn",
+      "committee": [
+        "P. Brown",
+        "B. Child",
+        "R. Holden",
+        "T. Mills",
+        "G. Riley",
+        "F. Wills"
+      ],
+      "bop_delegate": "B. Child",
+      "other": "",
+      "pdf_page": 104
+    },
+    {
+      "year": 1994,
+      "president": "P. Munn",
+      "vice_president": "B. Child",
+      "secretary": "P. Cederman",
+      "treasurer": "R. Holden",
+      "committee": [
+        "P. Brown",
+        "M. Champion",
+        "G. Riley",
+        "M. Sproul",
+        "H. Wills"
+      ],
+      "bop_delegate": "B. Child",
+      "other": "",
+      "pdf_page": 104
+    },
+    {
+      "year": 1995,
+      "president": "B. Child",
+      "vice_president": "R. Holden",
+      "secretary": "B. Hodgson",
+      "treasurer": "R. Holden",
+      "committee": [
+        "P. Brown",
+        "M. Champion",
+        "R. Edmonds",
+        "J. Loughlin",
+        "G. Riley",
+        "M. Sproull"
+      ],
+      "bop_delegate": "P. Smit",
+      "other": "",
+      "pdf_page": 104
+    },
+    {
+      "year": 1996,
+      "president": "R. Holden",
+      "vice_president": "T. Otway",
+      "secretary": "B. Hodgson",
+      "treasurer": "J. Loughlin",
+      "committee": [
+        "P. Baveystock",
+        "P. Brown",
+        "M. Champion",
+        "R. Edmonds",
+        "G. Riley",
+        "M. Sproull"
+      ],
+      "bop_delegate": "M. Sproull",
+      "other": "",
+      "pdf_page": 104
+    },
+    {
+      "year": 1997,
+      "president": "T. Otway",
+      "vice_president": "M. Sproull",
+      "secretary": "B. Hodgson",
+      "treasurer": "J. Loughlin",
+      "committee": [
+        "P. Baveystock",
+        "P. Brown",
+        "M. Champion",
+        "R. Edmonds",
+        "M. Maunder",
+        "G. Riley"
+      ],
+      "bop_delegate": "M. Sproull",
+      "other": "",
+      "pdf_page": 104
+    },
+    {
+      "year": 1998,
+      "president": "M. Sproull",
+      "vice_president": "M. Champion",
+      "secretary": "J. Turnbull",
+      "treasurer": "J. Loughlin",
+      "committee": [
+        "P. Baveystock",
+        "J. Church",
+        "R. Edmonds",
+        "R. Ellison",
+        "B. Hodgson",
+        "G. Riley",
+        "J. Roberts",
+        "P. Walker"
+      ],
+      "bop_delegate": "M. Sproull",
+      "other": "",
+      "pdf_page": 104
+    },
+    {
+      "year": 1999,
+      "president": "J. Loughlin",
+      "vice_president": "J. Turnbull",
+      "secretary": "J. Church",
+      "treasurer": "J. Roberts",
+      "committee": [
+        "P. Baveystock",
+        "R. Edmonds",
+        "R. Ellison",
+        "G. Riley",
+        "P. Walker"
+      ],
+      "bop_delegate": "M. Sproull",
+      "other": "",
+      "pdf_page": 104
+    },
+    {
+      "year": 2000,
+      "president": "G. Riley",
+      "vice_president": "R. Ellison",
+      "secretary": "J. Church",
+      "treasurer": "J. Roberts",
+      "committee": [
+        "K. Aitken",
+        "P. Baveystock",
+        "P. Donaldson",
+        "R. Edmonds",
+        "P. Walker"
+      ],
+      "bop_delegate": "M. Sproull",
+      "other": "",
+      "pdf_page": 104
+    }
+  ],
+  "ladies_committees": [
+    {
+      "year": 1987,
+      "president": "P. Carter",
+      "vice_president": "",
+      "secretary": "J. Kerr",
+      "treasurer": "",
+      "committee": [
+        "M. Calver",
+        "H. Casey",
+        "J. Stanford",
+        "R. West"
+      ],
+      "other": "",
+      "pdf_page": 123
+    },
+    {
+      "year": 1988,
+      "president": "M. Calver",
+      "vice_president": "H. Casey",
+      "secretary": "M. Lilly",
+      "treasurer": "K. Christie",
+      "committee": [
+        "J. Stanford",
+        "S. Morris",
+        "S. Crawford"
+      ],
+      "other": "",
+      "pdf_page": 123
+    },
+    {
+      "year": 1989,
+      "president": "M. Calver",
+      "vice_president": "H. Casey",
+      "secretary": "J. Paris",
+      "treasurer": "K. Christie",
+      "committee": [
+        "C. Cederman",
+        "S. Crawford",
+        "S. Morris"
+      ],
+      "other": "",
+      "pdf_page": 123
+    },
+    {
+      "year": 1990,
+      "president": "H. Casey",
+      "vice_president": "T. Congreve",
+      "secretary": "N. Tozer",
+      "treasurer": "K. Christie",
+      "committee": [
+        "E. Marter",
+        "S. Crawford",
+        "C. Cederman"
+      ],
+      "other": "",
+      "pdf_page": 123
+    },
+    {
+      "year": 1991,
+      "president": "H. Casey",
+      "vice_president": "T. Congreve",
+      "secretary": "N. Tozer",
+      "treasurer": "K. Christie",
+      "committee": [
+        "S. Crawford",
+        "C. Cederman",
+        "E. Marter",
+        "S. Trustrum",
+        "J. Mack"
+      ],
+      "other": "",
+      "pdf_page": 123
+    },
+    {
+      "year": 1992,
+      "president": "S. Crawford",
+      "vice_president": "C. Cederman",
+      "secretary": "J. White",
+      "treasurer": "K. Christie",
+      "committee": [
+        "E. Marter",
+        "S. Trustrum",
+        "J. Mack",
+        "C. Jones",
+        "P. Sproull"
+      ],
+      "other": "",
+      "pdf_page": 123
+    },
+    {
+      "year": 1993,
+      "president": "S. Crawford",
+      "vice_president": "C. Cederman",
+      "secretary": "J. White",
+      "treasurer": "K. Christie",
+      "committee": [
+        "E. Marter",
+        "S. Trustrum",
+        "J. Mack",
+        "C. Jones",
+        "P. Sproull"
+      ],
+      "other": "",
+      "pdf_page": 123
+    },
+    {
+      "year": 1994,
+      "president": "K. Christie",
+      "vice_president": "P. Sproull",
+      "secretary": "J. White",
+      "treasurer": "S. Cross",
+      "committee": [
+        "C. Cederman",
+        "J. Owens",
+        "J. Mack",
+        "C. Jones",
+        "B. McLeod",
+        "P. Swinburne"
+      ],
+      "other": "",
+      "pdf_page": 123
+    },
+    {
+      "year": 1995,
+      "president": "K. Christie",
+      "vice_president": "P. Sproull",
+      "secretary": "J. White",
+      "treasurer": "S. Cross",
+      "committee": [
+        "C. Jones",
+        "B. McLeod",
+        "P. Swinburne",
+        "C. Breeds"
+      ],
+      "other": "",
+      "pdf_page": 123
+    },
+    {
+      "year": 1996,
+      "president": "K. Christie",
+      "vice_president": "P. Sproull",
+      "secretary": "J. White",
+      "treasurer": "S. Cross",
+      "committee": [
+        "C. Jones",
+        "B. McLeod",
+        "P. Swinburne",
+        "C. Breeds"
+      ],
+      "other": "",
+      "pdf_page": 123
+    },
+    {
+      "year": 1997,
+      "president": "T. Congreve",
+      "vice_president": "",
+      "secretary": "B. McLeod",
+      "treasurer": "S. Cross",
+      "committee": [
+        "F. Horan",
+        "C. Jones",
+        "R. Palmer-Forbes",
+        "P. Swinburne",
+        "C. Breeds"
+      ],
+      "other": "",
+      "pdf_page": 123
+    },
+    {
+      "year": 1998,
+      "president": "T. Congreve",
+      "vice_president": "F. Horan",
+      "secretary": "B. McLeod",
+      "treasurer": "S. Cross",
+      "committee": [
+        "D. Decke",
+        "J. Dunlop",
+        "C. Jones",
+        "L. Loughlin",
+        "R. Palmer-Forbes"
+      ],
+      "other": "",
+      "pdf_page": 123
+    },
+    {
+      "year": 1999,
+      "president": "F. Horan",
+      "vice_president": "S. Cross",
+      "secretary": "S. Bates",
+      "treasurer": "S. Cross",
+      "committee": [
+        "D. Decke",
+        "J. Dunlop",
+        "L. Loughlin",
+        "S. Marson",
+        "R. Palmer Forbes",
+        "M. Snodgrass",
+        "M. Young"
+      ],
+      "other": "",
+      "pdf_page": 123
+    },
+    {
+      "year": 2000,
+      "president": "F. Horan",
+      "vice_president": "S. Cross",
+      "secretary": "S. Bates",
+      "treasurer": "S. Cross",
+      "committee": [
+        "J. Dunlop",
+        "Nancy McDonnell",
+        "Rewa Palmer-Forbes",
+        "Margaret Snodgrass"
+      ],
+      "other": "Players Committee representative: Rewa Palmer-Forbes",
+      "pdf_page": 123
+    }
+  ]
+}
