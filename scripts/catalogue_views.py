@@ -149,4 +149,7 @@ def build_catalogue(root, page, heading, book, collection, cards, club_records):
     add_search(heritage['jack_carter']['title'],'jack-carter.html',' '.join(heritage['jack_carter']['paragraphs']),'Member recollection')
     add_search('Member memories','member-memories.html','Personal experiences, recollections and interview prompts','Contribution guide')
     add_search('Supplied heritage photographs','supplied-photographs.html',' '.join(p['title']+' '+p['caption'] for p in heritage['photographs']),'Photograph collection')
+    from veteran_records import veteran_search_records
+    for title, url, text, kind in veteran_search_records(json.loads((root/'content/veteran-records.json').read_text())):
+        add_search(title,url,text,kind)
     (root/'assets/search-index.json').write_text(json.dumps(search,ensure_ascii=False,separators=(',',':'))+'\n')
