@@ -63,7 +63,13 @@ index=json.loads((R/'assets/search-index.json').read_text())
 catalogue=json.loads((R/'content/catalogue.json').read_text())
 records=json.loads((R/'content/club-records.json').read_text())
 assert sum(item['url'] == 'racecourse-reserve.html' for item in index) == 1
-assert len(index)==306+len(collection['articles'])+len(catalogue['topics'])+len(catalogue['people'])+len(catalogue['source_records'])+1+sum(len(records[key]) for key in records)+3+sum(len(s['entries']) for s in catalogue.get('volunteer_sections',[]))+1
+veterans=json.loads((R/'content/veteran-records.json').read_text())
+assert [r['year'] for r in veterans['men_early']]==list(range(1953,1974))
+assert [r['year'] for r in veterans['men_committees']]==list(range(1974,2001))
+assert [r['year'] for r in veterans['ladies_committees']]==list(range(1987,2001))
+veteran_count=1+sum(len(veterans[k]) for k in ('men_early','men_committees','ladies_committees'))
+assert sum(item['url'].startswith('veteran-records.html') for item in index)==veteran_count
+assert len(index)==veteran_count+306+len(collection['articles'])+len(catalogue['topics'])+len(catalogue['people'])+len(catalogue['source_records'])+1+sum(len(records[key]) for key in records)+3+sum(len(s['entries']) for s in catalogue.get('volunteer_sections',[]))+1
 for item in index:
  target=urlsplit(item['url'])
  assert (R/target.path).exists()
